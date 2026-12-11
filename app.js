@@ -127,24 +127,24 @@ function mountGeneratorApp() {
 
         <div class="form-row">
           <div class="form-group">
-            <label for="jour">Jour du virement <span class="tip" data-tip="?date dans l'url (ou choix dans la liste)." tabindex="0">ⓘ</span></label>
+            <label for="jour">Jour du virement <span class="tip" data-tip="JJ de ?date dans l'url (ou choix dans la liste)." tabindex="0">ⓘ</span></label>
             <select id="jour" name="jour" required></select>
           </div>
 
           <div class="form-group">
-            <label for="moisVirement">Mois du virement <span class="tip" data-tip="idem jour du virement. (NB: MM)" tabindex="0">ⓘ</span></label>
+            <label for="moisVirement">Mois du virement <span class="tip" data-tip="MM de ?date dans l'url (ou choix dans la liste)." tabindex="0">ⓘ</span></label>
             <select id="moisVirement" name="moisVirement" required></select>
           </div>
         </div>
 
         <div class="form-row">
           <div class="form-group">
-            <label for="moisQuittance">Mois de la quittance <span class="tip" data-tip="idem jour du virement. (NB: MM)" tabindex="0">ⓘ</span></label>
+            <label for="moisQuittance">Mois de la quittance <span class="tip" data-tip="idem MM du virement (ou liste)." tabindex="0">ⓘ</span></label>
             <select id="moisQuittance" name="moisQuittance" required></select>
           </div>
 
           <div class="form-group">
-            <label for="anneeQuittance">Année de la quittance <span class="tip" data-tip="idem jour du virement. (NB: AAAA)" tabindex="0">ⓘ</span></label>
+            <label for="anneeQuittance">Année de la quittance <span class="tip" data-tip="idem AAAA du virement (ou liste)." tabindex="0">ⓘ</span></label>
             <input type="text" id="anneeQuittance" name="anneeQuittance" required />
           </div>
         </div>
